@@ -1,0 +1,22 @@
+{
+  "name": "smart-calculator-ui-enhancement",
+  "version": "1.0.0",
+  "description": "A smart calculator application with an enhanced user interface for improved usability and responsiveness.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "eslint": "^8.0.0",
+    "prettier": "^2.0.0"
+  },
+  "keywords": [
+    "calculator",
+    "UI",
+    "responsive",
+    "enhancement"
+  ],
+  "author": "",
+  "license": "ISC"
+}

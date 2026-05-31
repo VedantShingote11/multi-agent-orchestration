@@ -1,0 +1,91 @@
+/* Base styles for the calculator */
+body {
+  font-family: 'Arial', sans-serif;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: #f4f4f9;
+}
+
+.calculator {
+  width: 100%;
+  max-width: 400px;
+  background-color: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+}
+
+.display {
+  background-color: #222;
+  color: #fff;
+  font-size: 2em;
+  text-align: right;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1px;
+}
+
+button {
+  background-color: #e0e0e0;
+  border: none;
+  padding: 20px;
+  font-size: 1.5em;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #d4d4d4;
+}
+
+button:active {
+  background-color: #c8c8c8;
+}
+
+button.operator {
+  background-color: #f9a825;
+  color: #fff;
+}
+
+button.operator:hover {
+  background-color: #f57f17;
+}
+
+button.operator:active {
+  background-color: #ef6c00;
+}
+
+button.equals {
+  background-color: #4caf50;
+  color: #fff;
+  grid-column: span 2;
+}
+
+button.equals:hover {
+  background-color: #43a047;
+}
+
+button.equals:active {
+  background-color: #388e3c;
+}
+
+@media (max-width: 600px) {
+  .display {
+    font-size: 1.5em;
+    padding: 15px;
+  }
+
+  button {
+    padding: 15px;
+    font-size: 1.2em;
+  }
+}
